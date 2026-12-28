@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wekan</title>
+<meta name="description" content="Site requests, approvals and daily work for the office.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- On an iPhone: Share, then Add to Home Screen, opens it like an app. -->
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Wekan">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<style>:root{color-scheme:light dark}body{margin:0;font:16px/1.5 system-ui,sans-serif}#wait{padding:24px}</style>
+</head>
+<body>
+<p id="wait">Opening Wekan. The first time takes longer (about 10 MB)…</p>
+<script>addEventListener('flutter-first-frame',()=>document.getElementById('wait').remove())</script>
+<script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
